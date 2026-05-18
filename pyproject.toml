@@ -47,6 +47,6 @@ dev = ["pytest>=7.0"]
 corecoder = "corecoder.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/he-yufeng/CoreCoder"
-Repository = "https://github.com/he-yufeng/CoreCoder"
-Issues = "https://github.com/he-yufeng/CoreCoder/issues"
+Homepage = "https://github.com/fabulous283/corecoder-ai-agent"
+Repository = "https://github.com/fabulous283/corecoder-ai-agent"
+Issues = "https://github.com/fabulous283/corecoder-ai-agent/issues"
